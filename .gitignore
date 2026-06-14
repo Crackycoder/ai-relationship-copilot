@@ -1,0 +1,17 @@
+.env
+.env.local
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+node_modules/
+.next/
+out/
+coverage/
+htmlcov/
+.DS_Store
+vector_store/chroma_data/
+database/postgres_data/
+
